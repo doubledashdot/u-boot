@@ -10,7 +10,7 @@ jobs:
         device: [sm8250-samsung-r8q, sm8250-samsung-x1q]
 
     name: Build ${{ matrix.device }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout sources
